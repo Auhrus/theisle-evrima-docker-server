@@ -20,6 +20,8 @@ RUN mkdir -p "/home/steam/Steam/steamapps/common/The Isle Dedicated Server/" \
 COPY ./serverstart.sh /home/steam/serverstart.sh
 RUN chmod +x /home/steam/serverstart.sh
 
+RUN /home/steam/steamcmd/steamcmd.sh +login anonymous +app_info_update 1 +quit
+
 USER steam
 WORKDIR /home/steam/
 CMD ["/home/steam/serverstart.sh"]
