@@ -48,8 +48,9 @@ To run this project, you will need to set the following environment variables.
 
 The server start command:
 
-"/home/steam/Steam/steamapps/common/The Isle Dedicated Server/TheIsleServer.sh" $additionalcommands -log
-
+```bash
+"/home/steam/Steam/steamapps/common/The Isle Dedicated Server/TheIsleServer.sh" $additionalcommands -log -LOCALLOGTIMES -ini:Engine:[EpicOnlineServices]:DedicatedServerClientId=xyza7891gk5PRo3J7G9puCJGFJjmEguW -ini:Engine:[EpicOnlineServices]:DedicatedServerClientSecret=pKWl6t5i9NJK8gTpVlAxzENZ65P8hYzodV8Dqe5Rlc8
+```
 
 
 ## Update⏫

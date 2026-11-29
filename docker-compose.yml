@@ -1,0 +1,22 @@
+services:
+  theisle-evrima:
+    image: ghcr.io/auhrus/theisleevrima:latest
+    container_name: theisle-evrima
+    restart: unless-stopped
+
+    ports:
+      - "7777:7777/tcp"
+      - "7777:7777/udp"
+      - "10000:10000/tcp"
+
+    environment:
+      steambranch: "evrima"
+      additionalcommands: ""
+      updateonstart: "true"
+      TZ: "Europe/Berlin"
+
+    volumes:
+      - theisle-data:/home/steam/Steam/steamapps/common/The Isle Dedicated Server
+
+volumes:
+  theisle-data:
